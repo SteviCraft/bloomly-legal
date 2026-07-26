@@ -13,7 +13,7 @@ Bloomly is a privacy-first budget tracker for iOS.
 
 * Developer: Sasa Stevic
 * Location: Germany
-* Contact: stevicraft@proton.me
+* Contact: info@stevicraft.com 
 
 ## Website
 
