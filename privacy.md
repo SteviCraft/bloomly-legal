@@ -5,13 +5,13 @@ title: Privacy Policy
 
 # Privacy Policy
 
-**Last updated:** June 8, 2026
+**Last updated:** August 28, 2026
 
 ## Introduction
 
-Welcome to Bloomly ("Bloomly," "we," "our," or "us"). This Privacy Policy explains how we handle your information when you use our iOS application "Budget Planner - Bloomly" (the "App"). We are committed to protecting your privacy by following a privacy-first approach: **your financial data stays on your device and in your personal iCloud account — never on our servers.**
+Welcome to Bloomly ("Bloomly," "we," "our," or "us"). This Privacy Policy explains how we handle your information when you use our iOS application "Budget Planner - Bloomly" (the "App"). We are committed to protecting your privacy by following a privacy-first approach: **your financial data stays on your device and in your personal iCloud account - never on our servers.**
 
-Bloomly is developed by Sasa Stevic, an independent developer based in Germany.
+Bloomly is developed by SteviCraft Studio, an independent developer based in Germany.
 
 ## Information We Do NOT Collect
 
@@ -163,7 +163,7 @@ When you delete the app and disable iCloud sync, all your Bloomly data is perman
 
 ## In-App Purchase Information
 
-When you purchase Pro (Lifetime $12.99):
+When you purchase Pro (Lifetime €14.99):
 
 1. Apple processes the payment through your Apple ID
 2. Apple sends a purchase receipt to RevenueCat
@@ -205,10 +205,9 @@ The Apple App Store has its own privacy practices. When you download Bloomly, Ap
 
 Questions about this Privacy Policy or Bloomly's privacy practices?
 
-**Email:** stevicraft@proton.me
+**Email:** support@stevicraft.com
 
-**Developer:** Sasa Stevic
-**Location:** Germany
+**Developer:** SteviCraft Studio **Location:** Germany
 
 We typically respond within 2-3 business days.
 
