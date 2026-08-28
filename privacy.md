@@ -43,7 +43,7 @@ Your transactions, categories, savings goals, and preferences are stored locally
 
 If you have iCloud enabled and signed in, your data is automatically and **end-to-end encrypted** by Apple, then synced across your Apple devices via Apple's CloudKit service. This is the same secure technology Apple uses for iCloud Photos and iCloud Drive.
 
-**Important:** This data lives in **YOUR** iCloud account — not ours. We have no access to it. Apple is the data processor; you are the data controller.
+**Important:** This data lives in **YOUR** iCloud account - not ours. We have no access to it. Apple is the data processor; you are the data controller.
 
 To manage your iCloud sync:
 
@@ -55,7 +55,7 @@ To manage your iCloud sync:
 Bloomly includes Home Screen widgets in three sizes (Small, Medium, Large). The widget functionality:
 
 - Reads data **only** from the App Group container shared between the app and the widget extension
-- All data remains on your device — widgets do not transmit any information
+- All data remains on your device - widgets do not transmit any information
 - Widget snapshots are stored as local JSON files in your device's protected sandbox
 - Tap actions open the main app via custom URL scheme (`bloomly://`)
 
@@ -132,7 +132,7 @@ Bloomly is not directed at children under 13. We do not knowingly collect any in
 
 ## Your Rights (GDPR, CCPA, and Beyond)
 
-Because we don't collect your data, **most data privacy rights don't directly apply to us** — there's no data to access, delete, or transfer from our systems. However:
+Because we don't collect your data, **most data privacy rights don't directly apply to us** - there's no data to access, delete, or transfer from our systems. However:
 
 - **Right to Access:** All your data is visible to you directly in the app at any time
 - **Right to Delete:** Delete the app from your device and disable iCloud sync to permanently remove all data
@@ -221,6 +221,6 @@ That's the Bloomly promise.
 
 ---
 
-*Bloomly — Where your money blooms ❀*
+*Bloomly - Where your money blooms ❀*
 *A privacy-first budget tracker by an independent developer*
 *Made with ❤️ in Germany*
