@@ -114,7 +114,7 @@ These Terms are governed by the laws of **Germany**, without regard to its confl
 Questions about these Terms?
 
 **Email:** support@stevicraft.com
-**Developer:** Sasa Stevic
+**Developer:** SteviCraft Studio
 **Location:** Germany
 
 We typically respond within 2-3 business days.
