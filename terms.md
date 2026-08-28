@@ -5,7 +5,7 @@ title: Terms of Use
 
 # Terms of Use
 
-**Last updated:** June 8, 2026
+**Last updated:** August 28, 2026
 
 ## 1. Acceptance of Terms
 
@@ -29,13 +29,15 @@ You may NOT:
 
 ## 4. In-App Purchases
 
-Bloomly offers a one-time **Lifetime Pro** purchase ($12.99 USD or local equivalent) that unlocks all premium features permanently.
+Bloomly offers a one-time **Lifetime Pro** purchase (€14.99 EUR or local equivalent) that unlocks all premium features permanently.
 
 ### What Pro Includes:
 
 - All 4 themes unlocked (Rose, Lavender, Sage, Peach)
+- Category budgets with real-time tracking
 - Unlimited savings goals
 - Unlimited custom categories
+- Edit and delete default categories
 - CSV export
 - Lifetime updates
 
@@ -81,7 +83,7 @@ To the maximum extent permitted by law, Sasa Stevic and Bloomly shall not be lia
 - Loss of business opportunities
 - Personal injury
 
-Your total liability cap, if any, is limited to the amount you paid for the App (maximum $12.99).
+Your total liability cap, if any, is limited to the amount you paid for the App (maximum €14.99).
 
 ## 9. Apple's Role
 
@@ -111,7 +113,7 @@ These Terms are governed by the laws of **Germany**, without regard to its confl
 
 Questions about these Terms?
 
-**Email:** stevicraft@proton.me
+**Email:** support@stevicraft.com
 **Developer:** Sasa Stevic
 **Location:** Germany
 
@@ -119,5 +121,5 @@ We typically respond within 2-3 business days.
 
 ---
 
-*Bloomly — Where your money blooms ❀*
+*Bloomly - Where your money blooms ❀*
 *Made with ❤️ in Germany*
