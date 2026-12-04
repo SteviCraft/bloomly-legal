@@ -21,4 +21,4 @@ Visit https://stevicraft.github.io/bloomly-legal/ for the published documents.
 
 ---
 
-Bloomly — Where your money blooms 🌸
+Bloomly - Where your money blooms 🌸
