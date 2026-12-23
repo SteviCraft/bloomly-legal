@@ -3,6 +3,8 @@ layout: default
 title: Privacy Policy
 ---
 
+<div class="lang" lang="en" markdown="1">
+
 # Privacy Policy
 
 **Last updated:** December 4, 2026
@@ -222,3 +224,229 @@ That's the Bloomly promise.
 *Bloomly - Where your money blooms ❀*
 *A privacy-first budget tracker by an independent developer*
 *Made with ❤️ in Germany*
+
+</div>
+
+<div class="lang" lang="de" markdown="1">
+
+# Datenschutzerklärung
+
+**Stand:** 4. Dezember 2026
+
+## Einleitung
+
+Willkommen bei Bloomly („Bloomly“, „wir“ oder „uns“). Diese Datenschutzerklärung erläutert, wie wir mit deinen Informationen umgehen, wenn du unsere App **„Budget Planner - Bloomly“** (die „App“) nutzt, erhältlich für **iOS (Apple App Store)** und **Android (Google Play)**.
+
+Privatsphäre steht bei uns an erster Stelle: **Deine Finanzdaten bleiben auf deinem Gerät und in deinem eigenen persönlichen Cloud-Konto – niemals auf unseren Servern.**
+
+Bloomly wird von SteviCraft Studio entwickelt, einem unabhängigen Entwickler mit Sitz in Deutschland.
+
+> **Wichtig – Unterschiede zwischen den Plattformen:** Diese Erklärung gilt sowohl für die iOS- als auch für die Android-Version. Das meiste gilt für beide. Wo sich die Plattformen unterscheiden (Cloud-Speicher, Käufe, Biometrie, Widgets, Mitteilungen), ist der Text **ausdrücklich in einen Teil „iOS (Apple)“ und einen Teil „Android (Google)“ getrennt.** Bitte lies den Teil, der zu deinem Gerät passt.
+
+## Daten, die wir NICHT erheben
+
+**Sowohl unter iOS als auch unter Android** werden von Bloomly folgende Daten **NICHT** erhoben, gespeichert oder übermittelt:
+
+- ❌ Deine Buchungen, Einnahmen oder Ausgaben
+- ❌ Deine Sparziele, Budgets oder Angaben zu Schulden
+- ❌ Deine Kontonamen oder Kontostände
+- ❌ Dein Name (falls in den App-Einstellungen eingetragen)
+- ❌ Deine E-Mail-Adresse
+- ❌ Deine Telefonnummer
+- ❌ Deine Kontakte
+- ❌ Deine Fotos oder Dateien
+- ❌ Dein Standort
+- ❌ Dein Browserverlauf
+- ❌ Gerätekennungen zu Werbezwecken
+
+**Wir haben keine Server. Wir haben keine Datenbank. Wir sehen deine Finanzdaten nie.**
+
+## Wie deine Daten gespeichert werden
+
+### Auf deinem Gerät (beide Plattformen)
+
+Deine Buchungen, Kategorien, Sparziele, Schulden und Einstellungen werden **lokal auf deinem Gerät** gespeichert:
+
+- **iOS (Apple):** mit Apples Framework **SwiftData**.
+- **Android (Google):** in der Datenbank **Room / SQLite** (`bloomly.db`) in der privaten Sandbox der App.
+
+Auf beiden Plattformen verlassen diese Daten dein Gerät nur über die unten beschriebene Cloud-Sicherung (die in **dein eigenes** Cloud-Konto geht, nicht in unseres) oder wenn du sie selbst ausdrücklich exportierst.
+
+### Cloud-Sicherung – hier unterscheiden sich iOS und Android
+
+#### iOS (Apple) – iCloud / CloudKit
+
+Wenn iCloud aktiviert ist und du angemeldet bist, werden deine Daten von Apple **Ende-zu-Ende verschlüsselt** und über Apples Dienst CloudKit zwischen deinen Apple-Geräten synchronisiert – dieselbe Technik, die Apple für iCloud-Fotos und iCloud Drive verwendet.
+
+Diese Daten liegen in **DEINEM** iCloud-Konto, nicht in unserem. Wir haben keinen Zugriff darauf. Apple ist der Auftragsverarbeiter, du bist der Verantwortliche.
+
+Verwalten kannst du sie unter: **iPhone-Einstellungen → Apple-ID → iCloud → Apps, die iCloud verwenden → Bloomly**.
+
+#### Android (Google) – Android Auto Backup
+
+Unter Android ist für Bloomly die Betriebssystemfunktion **Android Auto Backup** aktiviert. Das bedeutet, dass Android die **Daten der App (deine Datenbank `bloomly.db`, bis zu 25 MB) automatisch in DEINEM persönlichen Google Drive sichern** kann, verknüpft mit deinem Google-Konto.
+
+Das Wichtigste zu dieser Sicherung:
+
+- Sie wird von **Android / Google auf Betriebssystemebene** durchgeführt, nicht von Bloomly.
+- Die Sicherung wird in **DEINEM eigenen Google Drive** gespeichert, zugeordnet zu deinem Google-Konto.
+- Sie ist **verschlüsselt**. Ab Android 9 wird die Sicherung mit einem Schlüssel verschlüsselt, der aus PIN, Muster oder Passwort deines Geräts abgeleitet wird und auf den **Google nicht zugreifen kann**.
+- **Wir (SteviCraft Studio) haben keinen Zugriff auf diese Sicherung** und erhalten ihre Inhalte nie. Google ist der Auftragsverarbeiter, du bleibst der Verantwortliche.
+- Die Sicherung dient vor allem dazu, deine Daten wiederherzustellen, wenn du die App neu installierst oder ein neues Android-Gerät einrichtest.
+
+**So deaktivierst du die Android-Sicherung** (wenn deine Daten nur auf dem Gerät bleiben sollen):
+
+- Android-System: **Einstellungen → Google → Sicherung** (oder **Einstellungen → System → Sicherung**) und die Sicherung für Bloomly bzw. für das Gerät ausschalten.
+
+> Hinweis: Das ist das Android-Gegenstück zu iCloud unter iOS. In beiden Fällen liegt die Sicherung verschlüsselt in **deinem** persönlichen Cloud-Konto, und wir sehen sie nie.
+
+## Home-Bildschirm-Widgets – nur iOS (Apple)
+
+Die Home-Bildschirm-Widgets (klein, mittel, groß) gibt es **nur in der iOS-Version**. Die Android-Version enthält derzeit **keine** Home-Bildschirm-Widgets.
+
+Unter iOS gilt für die Widgets:
+
+- Sie lesen Daten **ausschließlich** aus dem App-Group-Container, den sich App und Widget-Erweiterung teilen
+- Alle Daten bleiben auf deinem Gerät – Widgets übermitteln keine Informationen
+- Widget-Momentaufnahmen werden als lokale JSON-Dateien in der geschützten Sandbox deines Geräts gespeichert
+- Zum Öffnen der Haupt-App wird ein eigenes URL-Schema (`bloomly://`) verwendet
+
+**Widgets übermitteln keine Daten, greifen nicht auf das Netzwerk zu und senden keine Analysedaten.**
+
+## In-App-Käufe – unterschiedlich unter iOS und Android
+
+Bloomly bietet **Pro** als Einmalkauf an. Zahlung und Kaufprüfung funktionieren je nach Plattform unterschiedlich.
+
+#### iOS (Apple)
+
+- Apple wickelt die Zahlung über deine bestehende Apple-ID ab. Apple ist der Verkäufer (Merchant of Record).
+- Wir nutzen **RevenueCat**, um den Kauf bzw. die Berechtigung zu prüfen. RevenueCat erhält ausschließlich:
+  - eine **anonyme Nutzer-ID** (eine zufällige Zeichenfolge ohne Bezug zu deiner Identität),
+  - deinen **Kaufstatus** (z. B. „Pro: aktiv“),
+  - das **gekaufte Produkt** und
+  - dein **Land** (anonymisiert, für steuerliche Zwecke).
+- RevenueCat erhält **nicht** deinen Namen, deine E-Mail-Adresse oder Finanzdaten.
+- Datenschutzerklärung von Apple: https://www.apple.com/legal/privacy/
+- Datenschutzerklärung von RevenueCat: https://www.revenuecat.com/privacy
+
+#### Android (Google)
+
+- Die Android-Version nutzt **direkt Google Play Billing** (`com.android.billingclient`). **RevenueCat wird unter Android NICHT verwendet.**
+- **Google ist der Verkäufer** (Merchant of Record) und wickelt die Zahlung über dein Google-Konto ab.
+- Dein Pro-Status (für das Produkt `bloomly_pro_lifetime`) wird bei Google Play geprüft und anschließend **lokal auf deinem Gerät** zwischengespeichert. Wir betreiben dafür keinen Server und erhalten deine Zahlungsdaten nie.
+- Für die Verarbeitung deines Kaufs durch Google gilt die Datenschutzerklärung von Google: https://policies.google.com/privacy
+
+Auf **beiden Plattformen** laufen keinerlei Zahlungsdaten (Kartennummern, Bankverbindungen, Rechnungsadressen) über Bloomly oder den Entwickler.
+
+## Analyse und Tracking
+
+**Sowohl unter iOS als auch unter Android** enthält Bloomly **KEIN Analyse-Tracking**:
+
+- ❌ Kein Google Analytics
+- ❌ Kein Facebook SDK
+- ❌ Kein Mixpanel / Amplitude
+- ❌ Keine Werbe-Tracker von Drittanbietern
+- ❌ Kein Geräte-Fingerprinting
+- ❌ Keine Abfragen zur App-Tracking-Transparenz (ATT) nötig (iOS)
+
+Die App verbindet sich mit keinem Analysedienst. Wir wissen nicht, wie viele Nutzer wir haben, welche Funktionen sie verwenden oder wie lange sie in der App sind.
+
+## Mitteilungen – nur iOS (Apple)
+
+Lokale Mitteilungen (tägliche Erinnerungen an Ausgaben, Meldungen zu erreichten Zielen, Erinnerungen an wiederkehrende Buchungen) gibt es derzeit **nur in der iOS-Version**. Die Android-Version verschickt momentan **keine** Mitteilungen.
+
+Unter iOS sind **alle Mitteilungen zu 100 % lokal** und werden von Apples Framework UserNotifications auf deinem Gerät verarbeitet. Es werden keine Daten an einen Server übermittelt, und wir nutzen keinen Push-Dienst (APNs).
+
+Deaktivieren kannst du sie unter iOS in der App unter **Profil → Mitteilungen** oder unter **iOS-Einstellungen → Mitteilungen → Bloomly**.
+
+## Biometrische Sperre
+
+Bloomly bietet optional eine biometrische App-Sperre. Die biometrische Prüfung übernimmt immer das Betriebssystem; die App erhält nur die Information, ob sie erfolgreich war, niemals die biometrischen Daten selbst.
+
+- **iOS (Apple):** Face ID / Touch ID, verarbeitet von Apples Secure Enclave.
+- **Android (Google):** Entsperren per Fingerabdruck oder Gesicht über Androids **BiometricPrompt**, verarbeitet vom Android-System.
+
+Auf beiden Plattformen kannst du die Sperre unter **Profil → Biometrische Sperre** ein- oder ausschalten.
+
+## Daten, die wir nicht weitergeben
+
+Da wir deine Daten nicht erheben, können wir sie auch nicht:
+
+- an Werbetreibende verkaufen
+- an Marketingunternehmen weitergeben
+- an Analyseplattformen übermitteln
+- gegenüber Datenhändlern offenlegen
+
+**Kein Dritter wird über Bloomly jemals deine Buchungen, Kontostände oder finanzielle Lage sehen.**
+
+## Datenschutz von Kindern
+
+Bloomly richtet sich nicht an Kinder. Die App ist für Erwachsene gedacht, die ihre persönlichen Finanzen verwalten, und wir erheben wissentlich von niemandem Daten, auch nicht von Kindern.
+
+## Deine Rechte (DSGVO, CCPA und weitere)
+
+Da wir deine Daten nicht erheben, **betreffen uns die meisten Datenschutzrechte nicht unmittelbar** – in unseren Systemen gibt es keine Daten, die man einsehen, löschen oder übertragen könnte. Dennoch gilt:
+
+- **Recht auf Auskunft:** Alle deine Daten sind für dich jederzeit direkt in der App sichtbar.
+- **Recht auf Löschung:** Lösche die App von deinem Gerät, um die lokalen Daten zu entfernen. Um auch die Cloud-Kopie zu entfernen, deaktiviere zusätzlich die iCloud-Synchronisation (iOS) bzw. lösche oder deaktiviere die Android-Sicherung in deinem Google-Konto (Android).
+- **Recht auf Datenübertragbarkeit:** Mit **„Als CSV exportieren“** lädst du alle deine Buchungen als gewöhnliche CSV-Datei herunter (Pro-Funktion). Auf beiden Plattformen verfügbar.
+- **Recht auf Widerruf der Einwilligung:** Du kannst die iCloud-Synchronisation (iOS) oder Android Auto Backup (Android) jederzeit deaktivieren.
+
+Für Daten in **deiner** iCloud (iOS) oder **deinem** Google Drive (Android) ist Apple bzw. Google für diese Speicherung datenschutzrechtlich zuständig – wende dich bei cloudbezogenen Anfragen direkt dorthin.
+
+### Besonderer Hinweis für Nutzer in der EU (DSGVO)
+
+Als Entwickler mit Sitz in der EU (Deutschland) halten wir die DSGVO ein. Da Bloomly als App ohne jede Datenerhebung konzipiert ist, gilt:
+
+- Bloomly oder der Entwickler verarbeiten **keine personenbezogenen Daten** auf eigenen Systemen.
+- **Datenschutzbeauftragter:** nicht erforderlich (wir verarbeiten selbst keine personenbezogenen Daten).
+- Eine Cloud-Sicherung (iCloud unter iOS, Google Drive unter Android) liegt in **deinem eigenen** Konto; Apple bzw. Google ist dafür Auftragsverarbeiter, nicht wir.
+
+Bei Fragen zur DSGVO erreichst du uns unter der unten genannten E-Mail-Adresse.
+
+## Speicherdauer
+
+Deine Daten bleiben erhalten, solange die App installiert und deine Cloud-Sicherung aktiv ist:
+
+- **iOS (Apple):** Die Daten bleiben in deiner iCloud, solange die Synchronisation aktiviert ist. Wenn du die Synchronisation deaktivierst und die App löschst, werden sie entfernt (gemäß Apples üblichem Löschverfahren).
+- **Android (Google):** Die Daten bleiben in deinem Google Drive, solange Android Auto Backup aktiviert ist. Sie werden entfernt, wenn du die Sicherung deaktivieren bzw. in deinem Google-Konto löschen und die App deinstallieren.
+
+## Internationale Nutzer
+
+Bloomly ist weltweit verfügbar. Unabhängig von deinem Standort bleiben deine Daten in deinem eigenen Cloud-Konto (es gelten die Regeln von Apple bzw. Google zum Speicherort). Wir übermitteln deine Daten nicht ins Ausland, weil wir sie nie besitzen. Diese Datenschutzerklärung gilt für alle Nutzer weltweit.
+
+## App Store / Google Play
+
+Apple App Store und Google Play haben eigene Datenschutzpraktiken und erheben Informationen zu deinem Download und Kauf, auf die wir keinen Zugriff haben.
+
+- Apple: https://www.apple.com/legal/privacy/
+- Google Play: https://policies.google.com/privacy
+
+## Änderungen dieser Datenschutzerklärung
+
+Wir können diese Datenschutzerklärung gelegentlich aktualisieren. In diesem Fall ändert sich das Datum oben, und wesentliche Änderungen werden in den Versionshinweisen der App angekündigt.
+
+## Kontakt
+
+Fragen zu dieser Datenschutzerklärung oder zum Datenschutz bei Bloomly?
+
+**E-Mail:** support@stevicraft.com
+
+**Entwickler:** SteviCraft Studio
+**Standort:** Deutschland
+
+Wir antworten in der Regel innerhalb von 2 bis 3 Werktagen.
+
+## Kurz zusammengefasst
+
+> **Wir haben deine Daten nicht. Wir wollen sie nicht.** Unter iOS liegen deine Daten in **deiner** iCloud, unter Android werden sie in **deinem** Google Drive gesichert – beides verschlüsselt, beides in deinem eigenen Konto. Wir sehen nichts. 🌸
+
+Das ist das Bloomly-Versprechen.
+
+---
+
+*Bloomly – Wo dein Geld aufblüht ❀*
+*Ein Budgetplaner mit Privatsphäre an erster Stelle, von einem unabhängigen Entwickler*
+*Mit ❤️ in Deutschland gemacht*
+
+</div>

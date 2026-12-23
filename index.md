@@ -2,6 +2,9 @@
 layout: default
 title: Bloomly
 ---
+
+<div class="lang" lang="en" markdown="1">
+
 # Bloomly
 🌸 **Where your money blooms** 🌸
 A beautiful, privacy-first budget tracker for iPhone.
@@ -47,3 +50,55 @@ Bloomly is available on the [App Store](https://apps.apple.com/app/id6768290042)
 ---
 *Made with ❤️ by an independent developer*
 *© 2026 SteviCraft Studio. All rights reserved.*
+
+</div>
+
+<div class="lang" lang="de" markdown="1">
+
+# Bloomly
+🌸 **Wo dein Geld aufblüht** 🌸
+Ein schöner Budgetplaner fürs iPhone, bei dem Privatsphäre an erster Stelle steht.
+
+---
+### 📜 Rechtliches
+- [Datenschutzerklärung](https://stevicraft.github.io/bloomly-legal/privacy.html)
+- [Nutzungsbedingungen](https://stevicraft.github.io/bloomly-legal/terms.html)
+
+---
+### ✨ Über Bloomly
+Bloomly ist eine App für deine persönlichen Finanzen, mit achtsamer Gestaltung und kompromisslosem Datenschutz. Erfasse deine Buchungen, setze dir Sparziele und sieh zu, wie deine Finanzen aufblühen – während deine Daten zu 100 % privat bleiben.
+
+---
+### Was macht Bloomly anders?
+- 🌷 **4 schöne Designs** – Rose, Lavender, Sage, Peach
+- 💰 **Einmalkauf** – lebenslanger Zugriff, keine Abos
+- 🚫 **Keine Werbung, kein Tracking, keine Server** – niemals
+- 🔒 **Privatsphäre zuerst** – deine Daten verlassen NIE deine iCloud
+- ☁️ **iCloud-Synchronisation** auf all deinen Apple-Geräten
+- 📱 **Home-Bildschirm-Widgets** in 3 Größen (klein, mittel, groß)
+- 🌍 **12 Sprachen werden unterstützt**
+
+---
+### Unterstützte Sprachen
+Englisch, Deutsch, Spanisch (Spanien und Mexiko), Französisch (Frankreich und Kanada), Italienisch, Polnisch, Portugiesisch (Brasilien), Japanisch, Türkisch, Kroatisch.
+
+---
+### Unser Datenschutzversprechen
+> **Wir haben deine Daten nicht. Wir wollen sie nicht. Deine Finanzen liegen in DEINER iCloud, von Apple verschlüsselt. Wir sehen nichts.**
+Das war's. Das ist die ganze Richtlinie. 🌸
+
+---
+### 📱 Download
+Bloomly gibt es im [App Store](https://apps.apple.com/app/id6768290042).
+
+---
+### 💌 Kontakt
+- **E-Mail:** support@stevicraft.com
+- **Entwickler:** SteviCraft Studio
+- **Standort:** Deutschland
+
+---
+*Mit ❤️ von einem unabhängigen Entwickler gemacht*
+*© 2026 SteviCraft Studio. Alle Rechte vorbehalten.*
+
+</div>

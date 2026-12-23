@@ -3,6 +3,8 @@ layout: default
 title: Terms of Use
 ---
 
+<div class="lang" lang="en" markdown="1">
+
 # Terms of Use
 
 **Last updated:** August 28, 2026
@@ -123,3 +125,130 @@ We typically respond within 2-3 business days.
 
 *Bloomly - Where your money blooms ❀*
 *Made with ❤️ in Germany*
+
+</div>
+
+<div class="lang" lang="de" markdown="1">
+
+# Nutzungsbedingungen
+
+**Stand:** 28. August 2026
+
+## 1. Zustimmung zu den Bedingungen
+
+Mit dem Herunterladen, Installieren oder Nutzen von Bloomly („Budget Planner - Bloomly“, die „App“) stimmst du diesen Nutzungsbedingungen zu. Wenn du nicht zustimmst, nutze die App bitte nicht.
+
+## 2. Über Bloomly
+
+Bloomly ist eine App für persönliche Finanzen und Budgetplanung für iOS, entwickelt von **Sasa Stevic**, einem unabhängigen Entwickler mit Sitz in Deutschland.
+
+## 3. Lizenz
+
+Vorbehaltlich dieser Bedingungen gewähren wir dir eine beschränkte, nicht ausschließliche, nicht übertragbare, widerrufliche Lizenz zur Nutzung der App für persönliche, nicht gewerbliche Zwecke auf Apple-Geräten, die dir gehören oder über die du verfügst.
+
+Du darfst NICHT:
+
+- die App zurückentwickeln (Reverse Engineering), dekompilieren oder disassemblieren
+- die App verändern, anpassen oder abgeleitete Werke erstellen
+- die App verbreiten, verkaufen, vermieten, verleihen oder unterlizenzieren
+- Eigentumshinweise oder Kennzeichnungen entfernen
+- die App zu rechtswidrigen Zwecken nutzen
+
+## 4. In-App-Käufe
+
+Bloomly bietet **Lifetime Pro** als Einmalkauf an (14,99 € oder Gegenwert in Landeswährung), der alle Premium-Funktionen dauerhaft freischaltet.
+
+### Das ist in Pro enthalten:
+
+- Alle 4 Designs freigeschaltet (Rose, Lavender, Sage, Peach)
+- Kategorie-Budgets mit Echtzeit-Verfolgung
+- Unbegrenzt viele Sparziele
+- Unbegrenzt viele eigene Kategorien
+- Standardkategorien bearbeiten und löschen
+- CSV-Export
+- Updates auf Lebenszeit
+
+### Kaufbedingungen:
+
+- Zahlungen werden von Apple über deine Apple-ID abgewickelt
+- Pro ist an deine Apple-ID gebunden (gilt auf allen Apple-Geräten, die mit derselben Apple-ID angemeldet sind)
+- **Keine Abos.** Keine wiederkehrenden Kosten. Einmal zahlen, für immer behalten.
+- Alle Käufe sind endgültig und nicht erstattungsfähig, soweit nicht gesetzlich vorgeschrieben
+- Erstattungsanfragen richtest du an Apple über [reportaproblem.apple.com](https://reportaproblem.apple.com)
+
+## 5. Käufe wiederherstellen
+
+Wenn du die App neu installierst oder auf ein neues Gerät wechselst, stellst du deinen Pro-Status über **Profil → Käufe wiederherstellen** wieder her. Das funktioniert, solange du mit derselben Apple-ID angemeldet bist, die du für den ursprünglichen Kauf verwendet hast.
+
+## 6. Deine Daten
+
+Deine Finanzdaten gehören dir. Bloomly erhebt, speichert oder übermittelt deine Finanzinformationen nicht. Alle Einzelheiten findest du in unserer [Datenschutzerklärung](https://stevicraft.github.io/bloomly-legal/privacy.html).
+
+Du bist dafür verantwortlich:
+
+- deine Daten über iCloud zu sichern
+- die Sicherheit deiner Apple-ID zu gewährleisten
+- deine Daten auf Richtigkeit zu prüfen
+
+## 7. Gewährleistungsausschluss
+
+Bloomly wird „wie besehen“ und „wie verfügbar“ ohne ausdrückliche oder stillschweigende Gewährleistungen jeglicher Art bereitgestellt, einschließlich, aber nicht beschränkt auf:
+
+- die Eignung für einen bestimmten Zweck
+- die Nichtverletzung von Rechten Dritter
+- die Richtigkeit oder Zuverlässigkeit von Informationen
+- den unterbrechungs- oder fehlerfreien Betrieb
+
+Bloomly ist ein **Werkzeug zur persönlichen Budgetplanung** und keine professionelle Finanzberatung. Ziehe bei wichtigen finanziellen Entscheidungen immer eine qualifizierte Finanzberatung hinzu.
+
+## 8. Haftungsbeschränkung
+
+Soweit gesetzlich zulässig, haften Sasa Stevic und Bloomly nicht für indirekte, beiläufige, besondere, Folge- oder Strafschäden, einschließlich, aber nicht beschränkt auf:
+
+- Datenverlust
+- entgangenen Gewinn oder Umsatz
+- entgangene Geschäftsmöglichkeiten
+- Personenschäden
+
+Deine gesamte Haftungshöchstgrenze, sofern vorhanden, ist auf den Betrag beschränkt, den du für die App bezahlt hast (höchstens 14,99 €).
+
+## 9. Rolle von Apple
+
+Apple ist nicht verpflichtet, Wartungs- oder Supportleistungen für die App zu erbringen. Apple ist nicht für Ansprüche im Zusammenhang mit der App verantwortlich, einschließlich, aber nicht beschränkt auf:
+
+- Produkthaftungsansprüche
+- Ansprüche, dass die App gesetzliche oder behördliche Anforderungen nicht erfüllt
+- Ansprüche aus Verbraucherschutz- oder ähnlichen Gesetzen
+
+Macht ein Dritter geltend, dass die App oder dein Besitz und deine Nutzung der App seine Rechte an geistigem Eigentum verletzen, ist allein Sasa Stevic (nicht Apple) für die Untersuchung, Verteidigung, Beilegung und Erfüllung dieses Anspruchs verantwortlich.
+
+## 10. Beendigung
+
+Wir können deinen Zugang zur App jederzeit ohne Vorankündigung beenden oder sperren, wenn dein Verhalten gegen diese Bedingungen verstößt oder anderen Nutzern oder uns schadet.
+
+Du kannst die Nutzung der App jederzeit beenden, indem du sie von deinem Gerät löschst.
+
+## 11. Änderungen dieser Bedingungen
+
+Wir können diese Bedingungen gelegentlich aktualisieren. Wesentliche Änderungen werden in den Versionshinweisen der App angekündigt. Wenn du die App nach Änderungen weiter nutzt, gilt das als Zustimmung zu den neuen Bedingungen.
+
+## 12. Anwendbares Recht
+
+Für diese Bedingungen gilt das Recht der Bundesrepublik **Deutschland** unter Ausschluss des Kollisionsrechts. Streitigkeiten werden vor den Gerichten in Deutschland entschieden.
+
+## 13. Kontakt
+
+Fragen zu diesen Bedingungen?
+
+**E-Mail:** support@stevicraft.com
+**Entwickler:** SteviCraft Studio
+**Standort:** Deutschland
+
+Wir antworten in der Regel innerhalb von 2 bis 3 Werktagen.
+
+---
+
+*Bloomly – Wo dein Geld aufblüht ❀*
+*Mit ❤️ in Deutschland gemacht*
+
+</div>
